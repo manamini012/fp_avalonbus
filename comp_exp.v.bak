@@ -1,0 +1,11 @@
+module comp_exp(NA, NB, SA, SB, Emax, Mmax, Mshift, Dexp, Comp);
+
+input [36:0] NA, NB;
+output SA, SB, Comp;
+output [7:0] Emax;
+output [27:0] Mmax, Mshift;
+output [4:0] Dexp;
+
+
+
+endmodule 

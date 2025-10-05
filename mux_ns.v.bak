@@ -1,0 +1,23 @@
+module mux_ns(NorA, NorB, MixA, MixB, EData, NA, NB)
+
+input [36:0] NorA, NorB, MixA, MixB;
+input [1:0] EData;
+output [36:0] NA, NB;
+
+if (EData == 2'b01) 
+	begin 
+	assign NA = NorA;
+	assign NB = NorB;
+	end 
+else if (EData == 2'b10) 
+	begin 
+	assign NA = MixA;
+	assign NB = MixB;
+	end 
+else 
+	begin 
+	assign NA = 37'b0;
+	assign NB = 37'b0;
+	end 
+
+endmodule 

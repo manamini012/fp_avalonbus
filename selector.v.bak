@@ -1,0 +1,23 @@
+module selector(NumA, NumB, EN, EData, NA, NB);
+
+input [31:0] NumA, NumB;
+input [1:0] EData;
+input EN;
+output reg [36:0] NA, NB;
+
+wire SA, SB;
+wire [7:0] EA, EB;
+wire [22:0] MA, MB;
+
+assign SA <= NumA[31];
+assign SB <= NumB[31];
+assign EA <= NumA[30:23];
+assign EB <= NumB[30:23];
+assign MA <= NumA[22:0];
+assign MB <= NumB[22:0];
+
+always @(*)
+begin
+
+end
+endmodule 

@@ -1,0 +1,47 @@
+module norm (
+    input  [36:0] NumberA,
+    input  [36:0] NumberB,
+    output reg [36:0] MA,
+    output reg [36:0] MB
+);
+
+    wire [3:0] Zcount_aux;
+    wire [27:0] MB_aux;
+    wire [6:0] EB;
+    wire [36:0] NumberB_aux;
+
+    // Component: zero (đếm số 0 đầu tiên)
+    zero zero_inst (
+        .T(NumberB_aux[27:0]),
+        .Zcount(Zcount_aux)
+    );
+
+    // Component: shift_left (dịch trái subnormal)
+    shift_left shift_left_inst (
+        .T(NumberB_aux[27:0]),
+        .Shift(Zcount_aux),
+        .S(MB_aux)
+    );
+
+    // Component: comp (so sánh hoặc xử lý A và B)
+    comp comp_inst (
+        .NumberA(NumberA),
+        .NumberB(NumberB),
+        .NA(MA),
+        .NB(NumberB_aux)
+    );
+
+    // Normalize subnormal
+    always @(*) begin
+        if (Zcount_aux != 4'b1111) begin
+            // Nếu NumberB là subnormal
+            MB[27:0] = {MB_aux[26:0], 1'b1};  // Gắn bit đánh dấu
+            MB[35:28] = EB;
+            MB[36] = NumberB_aux[36];
+        end else begin
+            // Nếu NumberB đã normal rồi
+            MB = NumberB_aux;
+        end
+    end
+
+endmodule

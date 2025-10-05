@@ -1,0 +1,47 @@
+module demux(NA, NB, EData, NA0, NB0, NA1, NB1, NA2, NB2);
+
+input [36:0] NA, NB;
+input [1:0] EData;
+output [36:0] NA0, NB0, NA1, NB1, NA2, NB2;
+
+always @(*) 
+begin 
+	case(EData)
+	2'b00: 
+		begin
+		NA0 = NA;
+		NB0 = NB;
+		NA1 = 37'b0;
+		NB1 = 37'b0;
+		NA2 = 37'b0;
+		NB2 = 37'b0;
+		end
+	2'b01:
+		begin
+		NA0 = 37'b0;
+		NB0 = 37'b0;
+		NA1 = NA;
+		NB1 = NB;
+		NA2 = 37'b0;
+		NB2 = 37'b0;
+		end
+	2'b10:
+		begin
+		NA0 = 37'b0;
+		NB0 = 37'b0;
+		NA1 = 37'b0;
+		NB1 = 37'b0;
+		NA2 = NA;
+		NB2 = NB;
+		end
+	default:
+		begin
+		NA0 = 37'b0;
+		NB0 = 37'b0;
+		NA1 = 37'b0;
+		NB1 = 37'b0;
+		NA2 = 37'b0;
+		NB2 = 37'bx;
+		end
+end 
+endmodule 

@@ -1,0 +1,163 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do project_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/vector.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module vector
+# 
+# Top level modules:
+# 	vector
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/signout.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module signout
+# 
+# Top level modules:
+# 	signout
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/round.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module round
+# 
+# Top level modules:
+# 	round
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/norm_vector.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module norm_vector
+# 
+# Top level modules:
+# 	norm_vector
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/mux_fpadder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module mux_fpadder
+# 
+# Top level modules:
+# 	mux_fpadder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/fpadder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module fpadder
+# 
+# Top level modules:
+# 	fpadder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/cla.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module cla
+# 
+# Top level modules:
+# 	cla
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/block_norm.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module block_norm
+# 
+# Top level modules:
+# 	block_norm
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/block_adder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module block_adder
+# 
+# Top level modules:
+# 	block_adder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/adder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module adder
+# 
+# Top level modules:
+# 	adder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/selector.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module selector
+# 
+# Top level modules:
+# 	selector
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/demux.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module demux
+# 
+# Top level modules:
+# 	demux
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/mux_ns.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module mux_ns
+# 
+# Top level modules:
+# 	mux_ns
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/mux_adder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module mux_adder
+# 
+# Top level modules:
+# 	mux_adder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/n_case.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module n_case
+# 
+# Top level modules:
+# 	n_case
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/comp_exp.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module comp_exp
+# 
+# Top level modules:
+# 	comp_exp
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/shift.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module shift
+# 
+# Top level modules:
+# 	shift
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/n_normal.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module n_normal
+# 
+# Top level modules:
+# 	n_normal
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/n_subn.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module n_subn
+# 
+# Top level modules:
+# 	n_subn
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/comp.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module comp
+# 
+# Top level modules:
+# 	comp
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/zero.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module zero
+# 
+# Top level modules:
+# 	zero
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/shift_left.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module shift_left
+# 
+# Top level modules:
+# 	shift_left
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/norm.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module norm
+# 
+# Top level modules:
+# 	norm
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/preadder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module preadder
+# 
+# Top level modules:
+# 	preadder
+# vlog -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project {C:/Users/manamini01/Downloads/Project/mux_n.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module mux_n
+# 
+# Top level modules:
+# 	mux_n
+# 

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <systemtable>
+  <columns>
+   <connections preferredWidth="111" />
+   <irq preferredWidth="34" />
+  </columns>
+ </systemtable>
+ <clocktable>
+  <columns>
+   <clockname preferredWidth="377" />
+   <clocksource preferredWidth="377" />
+   <frequency preferredWidth="357" />
+  </columns>
+ </clocktable>
+ <window width="1436" height="1222" x="0" y="0" />
+ <library expandedCategories="Project,Library" />
+</preferences>

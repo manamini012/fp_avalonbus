@@ -1,0 +1,38 @@
+module n_normal (
+    input  wire [36:0] NumberA,
+    input  wire [36:0] NumberB,
+    output wire        Comp,
+    output wire        SA,
+    output wire        SB,
+    output wire [7:0]  EA,
+    output wire [7:0]  EB,
+    output wire [27:0] MA,
+    output wire [27:0] MB
+);
+
+// Internal signals
+wire [27:0] Mshft_aux;
+wire [3:0]  Dexp_aux;
+
+// Component instantiation: comp_exp
+comp_exp comp0 (
+    .NumberA (NumberA),
+    .NumberB (NumberB),
+    .SA      (SA),
+    .SB      (SB),
+    .Emax    (EA),
+    .Eo      (EB),
+    .Mmax    (MA),
+    .Mshft   (Mshft_aux),
+    .Dexp    (Dexp_aux),
+    .Comp    (Comp)
+);
+
+// Component instantiation: shift
+shift comp1 (
+    .T    (Mshft_aux),
+    .shft (Dexp_aux),
+    .s    (MB)
+);
+
+endmodule

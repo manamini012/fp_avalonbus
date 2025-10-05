@@ -1,0 +1,62 @@
+module fpadder (
+    input  wire [31:0] NumberA,
+    input  wire [31:0] NumberB,
+    input  wire        A_S,
+    output wire [31:0] Result
+);
+
+    wire [27:0] MA_aux, MB_aux, Mout_aux;
+    wire [7:0]  EOut_aux;
+    wire        Comp_aux, Carry;
+    wire        SA_aux, SB_aux, S_aux;
+    wire        enable_aux;
+    wire [31:0] Ncase, Nadder;
+
+    // Component instances
+    preadder u_preadder (
+        .NumberA(NumberA),
+        .NumberB(NumberB),
+        .enable(enable_aux),
+        .SA(SA_aux),
+        .SB(SB_aux),
+        .C(Comp_aux),
+        .EOut(EOut_aux),
+        .MAOut(MA_aux),
+        .MBOut(MB_aux)
+    );
+
+    block_adder u_block_adder (
+        .SA(SA_aux),
+        .SB(SB_aux),
+        .A(MA_aux),
+        .B(MB_aux),
+        .A_S(A_S),
+        .Comp(Comp_aux),
+        .S(Mout_aux),
+        .SO(S_aux),
+        .Co(Carry)
+    );
+
+    norm_vector u_norm_vector (
+        .SS(S_aux),
+        .MS(Mout_aux),
+        .ES(EOut_aux),
+        .Co(Carry),
+        .N(Nadder)
+    );
+
+    mux_fpadder u_mux_fpadder (
+        .N1(Ncase),
+        .N2(Nadder),
+        .enable(enable_aux),
+        .Result(Result)
+    );
+
+    n_case u_n_case (
+        .NumberA(NumberA),
+        .NumberB(NumberB),
+        .enable(enable_aux),
+        .S(Ncase)
+    );
+
+endmodule

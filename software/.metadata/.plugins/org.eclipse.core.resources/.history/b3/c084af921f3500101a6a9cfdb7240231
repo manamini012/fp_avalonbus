@@ -1,0 +1,31 @@
+/*
+ * source.c
+ *
+ *  Created on: 20 May 2025
+ *      Author: Lenovo
+ */
+
+#include "stdio.h"
+#include "io.h"
+#include "system.h"
+
+int main() {
+    unsigned int a, b, z;
+
+    a = 0x3f800000;
+    b = 0x40000000;
+
+    IOWR(AVALON_0_BASE, 0, a);
+    IOWR(AVALON_0_BASE, 1, b);
+
+
+    z = IORD(AVALON_0_BASE, 3);
+
+
+    printf("Ket qua (hex): 0x%08X\n", z);
+
+    return 0;
+}
+
+
+

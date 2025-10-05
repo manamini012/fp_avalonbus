@@ -1,0 +1,24 @@
+module n_case(NA, NB, EN, S)
+
+input [31:0] NA, NB;
+input EN;
+output reg [31:0] S;
+
+wire [2:0] outA, outB;
+wire [7:0] EA, EB;
+wire [22:0] MA, MB;
+wire SA, SB;
+wire SS;
+wire [7:0] ES;
+wire [22:0] MS;
+
+assign SA = NA[31];
+assign SA = NA[31];
+
+always @(*)
+begin
+
+
+end 
+
+endmodule 

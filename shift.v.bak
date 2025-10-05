@@ -1,0 +1,53 @@
+module shift(T, shft, S);
+input [27:0] T;
+input [4:0] shft;
+output [27:0] S;
+
+reg {27:0} Z1, Z2, Z3, Z4;
+
+  
+    genvar i;
+
+    // Stage 0: Shift by 1 (if Shft[0] == 1)
+    generate
+        for (i = 0; i < 28; i = i + 1) begin : shift_stage_0
+            wire a = (i == 27) ? 1'b0 : T[i+1];
+            mux_1bit m (.A(T[i]), .B(a), .Sel(Shft[0]), .Z(Z1[i]));
+        end
+    endgenerate
+
+    // Stage 1: Shift by 2
+    generate
+        for (i = 0; i < 28; i = i + 1) begin : shift_stage_1
+            wire a = (i >= 26) ? 1'b0 : Z1[i+2];
+            mux_1bit m (.A(Z1[i]), .B(a), .Sel(Shft[1]), .Z(Z2[i]));
+        end
+    endgenerate
+
+    // Stage 2: Shift by 4
+    generate
+        for (i = 0; i < 28; i = i + 1) begin : shift_stage_2
+            wire a = (i >= 24) ? 1'b0 : Z2[i+4];
+            mux_1bit m (.A(Z2[i]), .B(a), .Sel(Shft[2]), .Z(Z3[i]));
+        end
+    endgenerate
+
+    // Stage 3: Shift by 8
+    generate
+        for (i = 0; i < 28; i = i + 1) begin : shift_stage_3
+            wire a = (i >= 20) ? 1'b0 : Z3[i+8];
+            mux_1bit m (.A(Z3[i]), .B(a), .Sel(Shft[3]), .Z(Z4[i]));
+        end
+    endgenerate
+
+    // Stage 4: Shift by 16
+    generate
+        for (i = 0; i < 28; i = i + 1) begin : shift_stage_4
+            wire a = (i >= 12) ? 1'b0 : Z4[i+16];
+            mux_1bit m (.A(Z4[i]), .B(a), .Sel(Shft[4]), .Z(Z5[i]));
+        end
+    endgenerate
+
+    assign s = Z5;
+
+endmodule

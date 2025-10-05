@@ -1,0 +1,24 @@
+module reg_case (
+    input  wire        clk,
+    input  wire        reset,    // Active high synchronous reset
+    input  wire [31:0] NumberA_in,
+    input  wire [31:0] NumberB_in,
+    input  wire        A_S_in,
+    output reg  [31:0] NumberA_out,
+    output reg  [31:0] NumberB_out,
+    output reg         A_S_out
+);
+
+    always @(posedge clk) begin
+        if (reset) begin
+            NumberA_out <= 32'd0;
+            NumberB_out <= 32'd0;
+            A_S_out     <= 1'b0;
+        end else begin
+            NumberA_out <= NumberA_in;
+            NumberB_out <= NumberB_in;
+            A_S_out     <= A_S_in;
+        end
+    end
+
+endmodule

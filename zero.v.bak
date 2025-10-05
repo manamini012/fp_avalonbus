@@ -1,0 +1,38 @@
+module zero (
+    input  wire [27:0] T,         // Significand
+    output reg  [4:0]  Zcount     // Number of leading zeros
+);
+
+    always @(*) begin
+        if (T[27] == 1'b1)        Zcount = 5'd0;
+        else if (T[26] == 1'b1)   Zcount = 5'd1;
+        else if (T[25] == 1'b1)   Zcount = 5'd2;
+        else if (T[24] == 1'b1)   Zcount = 5'd3;
+        else if (T[23] == 1'b1)   Zcount = 5'd4;
+        else if (T[22] == 1'b1)   Zcount = 5'd5;
+        else if (T[21] == 1'b1)   Zcount = 5'd6;
+        else if (T[20] == 1'b1)   Zcount = 5'd7;
+        else if (T[19] == 1'b1)   Zcount = 5'd8;
+        else if (T[18] == 1'b1)   Zcount = 5'd9;
+        else if (T[17] == 1'b1)   Zcount = 5'd10;
+        else if (T[16] == 1'b1)   Zcount = 5'd11;
+        else if (T[15] == 1'b1)   Zcount = 5'd12;
+        else if (T[14] == 1'b1)   Zcount = 5'd13;
+        else if (T[13] == 1'b1)   Zcount = 5'd14;
+        else if (T[12] == 1'b1)   Zcount = 5'd15;
+        else if (T[11] == 1'b1)   Zcount = 5'd16;
+        else if (T[10] == 1'b1)   Zcount = 5'd17;
+        else if (T[9]  == 1'b1)   Zcount = 5'd18;
+        else if (T[8]  == 1'b1)   Zcount = 5'd19;
+        else if (T[7]  == 1'b1)   Zcount = 5'd20;
+        else if (T[6]  == 1'b1)   Zcount = 5'd21;
+        else if (T[5]  == 1'b1)   Zcount = 5'd22;
+        else if (T[4]  == 1'b1)   Zcount = 5'd23;
+        else if (T[3]  == 1'b1)   Zcount = 5'd24;
+        else if (T[2]  == 1'b1)   Zcount = 5'd25;
+        else if (T[1]  == 1'b1)   Zcount = 5'd26;
+        else if (T[0]  == 1'b1)   Zcount = 5'd27;
+        else                     Zcount = 5'd28; // All bits are 0
+    end
+
+endmodule

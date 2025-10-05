@@ -1,0 +1,505 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\manamini01\Downloads\Project\simulation\modelsim
+vadder
+IN_M9ImgI7CE@XcbSQzH8P0
+V4b:A<jZ[2Q_0e8<Un<`Ub3
+Z1 dC:\Users\manamini01\Downloads\Project\simulation\modelsim
+w1745840014
+8C:/Users/manamini01/Downloads/Project/adder.v
+FC:/Users/manamini01/Downloads/Project/adder.v
+L0 3
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+Z4 !s92 -vlog01compat -work work +incdir+C:/Users/manamini01/Downloads/Project -O0
+!i10b 1
+!s100 XQ9R?`Mle=nVT?7EL?<f33
+!s85 0
+!s108 1746330973.068000
+!s107 C:/Users/manamini01/Downloads/Project/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/adder.v|
+!s101 -O0
+vblock_adder
+IChbADT9FERT1m8UbSD8?d3
+V;lmjFAmHGg=nl?g26>aJJ3
+R1
+w1745840254
+8C:/Users/manamini01/Downloads/Project/block_adder.v
+FC:/Users/manamini01/Downloads/Project/block_adder.v
+L0 3
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 Kz=NYB83P1gI<DHXbcnL`3
+!s85 0
+!s108 1746330972.889000
+!s107 C:/Users/manamini01/Downloads/Project/block_adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/block_adder.v|
+!s101 -O0
+vblock_norm
+I974^;g9NA><ie]5l2=gJ;1
+Ve`;@g@L8E@l8Vc_N[e`S]3
+R1
+w1746329629
+8C:/Users/manamini01/Downloads/Project/block_norm.v
+FC:/Users/manamini01/Downloads/Project/block_norm.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 h8`gg^MHkbFlYQ36LB^7G2
+!s85 0
+!s108 1746330972.712000
+!s107 C:/Users/manamini01/Downloads/Project/block_norm.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/block_norm.v|
+!s101 -O0
+vcla
+IcmK<@Pka:A6<FJ^ej>9`32
+V?R6MX3QWiLn<A<5^PdLj82
+R1
+w1745839886
+8C:/Users/manamini01/Downloads/Project/cla.v
+FC:/Users/manamini01/Downloads/Project/cla.v
+L0 3
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 Q61BlgckYm0ICB>:HN9l]0
+!s85 0
+!s108 1746330972.533000
+!s107 C:/Users/manamini01/Downloads/Project/cla.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/cla.v|
+!s101 -O0
+vcomp
+IHa3FIZ78iWTN3[g9YzUd81
+VAKRbk`lmJ@0@n^Kl58GPO0
+R1
+w1745661716
+8C:/Users/manamini01/Downloads/Project/comp.v
+FC:/Users/manamini01/Downloads/Project/comp.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 K>XXnC[2`k=o285PdSFh]0
+!s85 0
+!s108 1746330975.109000
+!s107 C:/Users/manamini01/Downloads/Project/comp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/comp.v|
+!s101 -O0
+vcomp_exp
+IH8Q=Fd32Bo=g]i9gSAoVO2
+VU:7BZZ_OjcLnYWHe@ilfg0
+R1
+w1745841418
+8C:/Users/manamini01/Downloads/Project/comp_exp.v
+FC:/Users/manamini01/Downloads/Project/comp_exp.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 A9>_m7?M=F3GWY3EATN=z2
+!s85 0
+!s108 1746330974.313000
+!s107 C:/Users/manamini01/Downloads/Project/comp_exp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/comp_exp.v|
+!s101 -O0
+vdemux
+I_boNO`z8bl0YnkW3<e5;F1
+VJcNk?fG5zB67<UT>>>IG[0
+R1
+w1745836338
+8C:/Users/manamini01/Downloads/Project/demux.v
+FC:/Users/manamini01/Downloads/Project/demux.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 MS`6`TN1UVF?ae^X5Jd[J2
+!s85 0
+!s108 1746330973.506000
+!s107 C:/Users/manamini01/Downloads/Project/demux.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/demux.v|
+!s101 -O0
+vfpadder
+IB@Go3_Db_emh10W@<ABU>2
+V;5ZBPIzHMkjP@1JH2QJ`A0
+R1
+w1744003390
+8C:/Users/manamini01/Downloads/Project/fpadder.v
+FC:/Users/manamini01/Downloads/Project/fpadder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 JS8=XkHnWni``TfcobTHK0
+!s85 0
+!s108 1746330972.313000
+!s107 C:/Users/manamini01/Downloads/Project/fpadder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/fpadder.v|
+!s101 -O0
+vmux_adder
+I][L1EF_Dl13UB02XiGnRB2
+VN?KfVH_MbJk?hV:4_:iSH0
+R1
+w1745836731
+8C:/Users/manamini01/Downloads/Project/mux_adder.v
+FC:/Users/manamini01/Downloads/Project/mux_adder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 [YoAVV^f:QnmkQ@kE<S6h1
+!s85 0
+!s108 1746330973.924000
+!s107 C:/Users/manamini01/Downloads/Project/mux_adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/mux_adder.v|
+!s101 -O0
+vmux_fpadder
+IV5]BcG1hW9OB^A4df?`>a2
+V[BY:IWg;Wa834UQW1;2_B0
+R1
+w1745840779
+8C:/Users/manamini01/Downloads/Project/mux_fpadder.v
+FC:/Users/manamini01/Downloads/Project/mux_fpadder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 3B1bi6XjLHMzIBBZEOSi]2
+!s85 0
+!s108 1746330972.112000
+!s107 C:/Users/manamini01/Downloads/Project/mux_fpadder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/mux_fpadder.v|
+!s101 -O0
+vmux_n
+!i10b 1
+!s100 D^SP4;Fflfc92:CBH>7RH3
+IIV:efli48_mD9WHmG_9:D3
+VdVB3NfD@3gNWJX6m@oV9T3
+R1
+w1746264089
+8C:/Users/manamini01/Downloads/Project/mux_n.v
+FC:/Users/manamini01/Downloads/Project/mux_n.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1746330976.108000
+!s107 C:/Users/manamini01/Downloads/Project/mux_n.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/mux_n.v|
+!s101 -O0
+R3
+R4
+vmux_ns
+IXm;[8nI<Pb<AI<VlXfJPl0
+V;]1DIT1BkbAlR=m]]H[og3
+R1
+w1745836423
+8C:/Users/manamini01/Downloads/Project/mux_ns.v
+FC:/Users/manamini01/Downloads/Project/mux_ns.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 :0mVPCGe<Ui;Y6;FI4]YA1
+!s85 0
+!s108 1746330973.716000
+!s107 C:/Users/manamini01/Downloads/Project/mux_ns.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/mux_ns.v|
+!s101 -O0
+vn_case
+If<nGTN?a2F^0Vozj>F3Rf2
+V1PL5GIm_N;:o^kJ7M80K:1
+R1
+w1745839768
+8C:/Users/manamini01/Downloads/Project/n_case.v
+FC:/Users/manamini01/Downloads/Project/n_case.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 ?:JAIb3=5bUW:6DjQz0RJ0
+!s85 0
+!s108 1746330974.133000
+!s107 C:/Users/manamini01/Downloads/Project/n_case.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/n_case.v|
+!s101 -O0
+vn_normal
+I8D]<_`DTbTg7LL1nN77hW3
+VB=BF;?C5c^Km:__UNgkbY2
+R1
+w1745661460
+8C:/Users/manamini01/Downloads/Project/n_normal.v
+FC:/Users/manamini01/Downloads/Project/n_normal.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 ;9Oj7g?^nc631G<GDB;`j2
+!s85 0
+!s108 1746330974.769000
+!s107 C:/Users/manamini01/Downloads/Project/n_normal.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/n_normal.v|
+!s101 -O0
+vn_subn
+ICYeJ7oeS984Ab0^_hS6nO1
+VNWzHTi6<M6hFMGfa7hI483
+R1
+w1745661614
+8C:/Users/manamini01/Downloads/Project/n_subn.v
+FC:/Users/manamini01/Downloads/Project/n_subn.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 BA@d6bM@Pf;d]^bc29Sk20
+!s85 0
+!s108 1746330974.955000
+!s107 C:/Users/manamini01/Downloads/Project/n_subn.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/n_subn.v|
+!s101 -O0
+vnorm
+IQ;ZcNbX6U4emk_MNzV?cB1
+V:?if3CYCzQLR_H]a[b4W`2
+R1
+w1746329670
+8C:/Users/manamini01/Downloads/Project/norm.v
+FC:/Users/manamini01/Downloads/Project/norm.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 f9_=cC3D=`H?TGzC_B9e63
+!s85 0
+!s108 1746330975.772000
+!s107 C:/Users/manamini01/Downloads/Project/norm.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/norm.v|
+!s101 -O0
+vnorm_vector
+IeX_>m[HQ=KU<m:IfNE8RS2
+ViSe^oO6`jANU:C7@@C7UW3
+R1
+w1744003332
+8C:/Users/manamini01/Downloads/Project/norm_vector.v
+FC:/Users/manamini01/Downloads/Project/norm_vector.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 1z_cU0j5oQGm:eMaT<d@I2
+!s85 0
+!s108 1746330971.913000
+!s107 C:/Users/manamini01/Downloads/Project/norm_vector.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/norm_vector.v|
+!s101 -O0
+vpreadder
+I=BMgfMh@0DIHmZK4aLUe>3
+VQAAo_N0^QfgX3nMz`^g=[1
+R1
+w1745839190
+8C:/Users/manamini01/Downloads/Project/preadder.v
+FC:/Users/manamini01/Downloads/Project/preadder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 2Ob>YW[BSzgl>8PEg82in0
+!s85 0
+!s108 1746330975.956000
+!s107 C:/Users/manamini01/Downloads/Project/preadder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/preadder.v|
+!s101 -O0
+vround
+I[bEom6BMo6`lTzXWc^0jE0
+V@21_@7lMb2?SbNWUDfA;m0
+R1
+w1745840396
+8C:/Users/manamini01/Downloads/Project/round.v
+FC:/Users/manamini01/Downloads/Project/round.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 BVJ59Ke5OgdbOXN@NoU_E1
+!s85 0
+!s108 1746330971.756000
+!s107 C:/Users/manamini01/Downloads/Project/round.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/round.v|
+!s101 -O0
+vselector
+IWL`C6IFKASiPXFHmSX>`a3
+V1ADSLmNU@VeijM3koJTT[0
+R1
+w1746329543
+8C:/Users/manamini01/Downloads/Project/selector.v
+FC:/Users/manamini01/Downloads/Project/selector.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 P7ch_QFMCME>Yl[5SjJBi2
+!s85 0
+!s108 1746330973.308000
+!s107 C:/Users/manamini01/Downloads/Project/selector.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/selector.v|
+!s101 -O0
+vshift
+I=]aT6Q2D[AYd?_EPfM:eY3
+VU`b<be@aOg4BRl7B@5SBB0
+R1
+w1745844294
+8C:/Users/manamini01/Downloads/Project/shift.v
+FC:/Users/manamini01/Downloads/Project/shift.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 GQUz>o4NE<V1ZS^?nJz5J3
+!s85 0
+!s108 1746330974.544000
+!s107 C:/Users/manamini01/Downloads/Project/shift.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/shift.v|
+!s101 -O0
+vshift_left
+I=h1;7VI2_=mf0eGXP_8Sa3
+V51d<FhFPUzNYm=6n<_lQF1
+R1
+w1746264182
+8C:/Users/manamini01/Downloads/Project/shift_left.v
+FC:/Users/manamini01/Downloads/Project/shift_left.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 X0O=LXz>FmkjnQzJ`Oj2?3
+!s85 0
+!s108 1746330975.530000
+!s107 C:/Users/manamini01/Downloads/Project/shift_left.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/shift_left.v|
+!s101 -O0
+vsignout
+I^FN5;miAUJZV9go6NahiY3
+VHUE2ee5QWL<mHDZPzA4f82
+R1
+w1745839677
+8C:/Users/manamini01/Downloads/Project/signout.v
+FC:/Users/manamini01/Downloads/Project/signout.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 >5NHGEd3^ZA81@UP91LMe2
+!s85 0
+!s108 1746330971.617000
+!s107 C:/Users/manamini01/Downloads/Project/signout.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/signout.v|
+!s101 -O0
+vvector
+IEA5`D7^JnN4Hk<0521UZQ1
+VJ^e^X@k:_z45]BSEkz<=i2
+R1
+w1743432624
+8C:/Users/manamini01/Downloads/Project/vector.v
+FC:/Users/manamini01/Downloads/Project/vector.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 2a^M5jP]0eB`^m]g[F4im3
+!s85 0
+!s108 1746330971.515000
+!s107 C:/Users/manamini01/Downloads/Project/vector.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/vector.v|
+!s101 -O0
+vzero
+Ii4@jM:TjJBMmNWfADVlHJ3
+V>0ab?1:L4Of=B[dkGZ=Cl1
+R1
+w1745662427
+8C:/Users/manamini01/Downloads/Project/zero.v
+FC:/Users/manamini01/Downloads/Project/zero.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 b;?DJ[@`7>f?FkD=?@S?J1
+!s85 0
+!s108 1746330975.299000
+!s107 C:/Users/manamini01/Downloads/Project/zero.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/manamini01/Downloads/Project|C:/Users/manamini01/Downloads/Project/zero.v|
+!s101 -O0
